@@ -2,6 +2,12 @@
 
 A one-to-one Android chat app in Java, using Firebase Authentication and Realtime Database.
 
+## Screenshots
+
+| Chats | Conversation |
+| --- | --- |
+| <img src="docs/chats.png" width="240" alt="Chat list with the latest message and unread count"> | <img src="docs/chat.png" width="240" alt="Conversation between two people"> |
+
 ## Features
 
 - Sign up, log in and password reset by email
