@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#C4B5FD</color>
+    <color name="primary_dark">#A78BFA</color>
+    <color name="on_primary">#1B1530</color>
+    <color name="background">#15111F</color>
+    <color name="surface">#231C35</color>
+    <color name="chat_background">#15111F</color>
+    <color name="bubble_sent">#5B21B6</color>
+    <color name="bubble_received">#2D2543</color>
+    <color name="text_primary">#F4F1FB</color>
+    <color name="text_secondary">#B5ACC9</color>
+    <color name="app_bar">#231C35</color>
+    <color name="avatar">#C2410C</color>
+</resources>

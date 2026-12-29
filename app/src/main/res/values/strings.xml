@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dardasha</string>
+    <string name="login">Log in</string>
+    <string name="login_subtitle">Log in to continue your chats</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="reset_sent">If this email has an account, a reset link is on its way.</string>
+    <string name="no_account">New here? Create an account</string>
+    <string name="sign_up">Create account</string>
+    <string name="have_account">Already have an account? Log in</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="status">Status</string>
+    <string name="password">Password</string>
+    <string name="password_help">At least 8 characters</string>
+    <string name="default_status">Hi there, I\'m using Dardasha</string>
+
+    <string name="chats">Chats</string>
+    <string name="people">People</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Log out</string>
+    <string name="new_chat">New chat</string>
+    <string name="back">Back</string>
+    <string name="save">Save changes</string>
+    <string name="saved">Profile saved</string>
+    <string name="unknown_user">Unknown user</string>
+
+    <string name="message_hint">Type a message</string>
+    <string name="send">Send</string>
+    <string name="empty_chats">No chats yet. Open People to start one.</string>
+    <string name="empty_people">No other people here yet</string>
+    <string name="empty_messages">Say hello to start the chat</string>
+
+    <string name="error_name">Enter your name</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_password_empty">Enter your password</string>
+    <string name="error_password_short">Use at least 8 characters</string>
+    <string name="error_login">Wrong email or password</string>
+    <string name="error_connection">Can\'t connect. Check your internet.</string>
+    <string name="error_load">Couldn\'t load. Try again later.</string>
+    <string name="error_send">Message not sent. Try again.</string>
+    <string name="error_unknown">Something went wrong. Try again.</string>
+</resources>

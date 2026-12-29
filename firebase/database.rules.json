@@ -1,0 +1,44 @@
+{
+  "rules": {
+    "users": {
+      ".read": "auth != null",
+      ".indexOn": ["username"],
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['id', 'username', 'status'])",
+        "id": { ".validate": "newData.val() === $uid" },
+        "username": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 50" },
+        "status": { ".validate": "newData.isString() && newData.val().length <= 100" },
+        "$other": { ".validate": false }
+      }
+    },
+    "messages": {
+      "$chatId": {
+        ".read": "auth != null && ($chatId.beginsWith(auth.uid + '_') || $chatId.endsWith('_' + auth.uid))",
+        "$messageId": {
+          ".write": "auth != null && !data.exists() && newData.child('sender').val() === auth.uid && ($chatId === auth.uid + '_' + newData.child('receiver').val() || $chatId === newData.child('receiver').val() + '_' + auth.uid)",
+          ".validate": "newData.hasChildren(['sender', 'receiver', 'text', 'timestamp'])",
+          "sender": { ".validate": "newData.isString()" },
+          "receiver": { ".validate": "newData.isString()" },
+          "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000" },
+          "timestamp": { ".validate": "newData.val() === now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
+    "userChats": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".indexOn": ["timestamp"],
+        "$otherUid": {
+          ".write": "auth != null && newData.exists() && (auth.uid === $uid || auth.uid === $otherUid)",
+          ".validate": "newData.hasChildren(['lastMessage', 'timestamp', 'unread'])",
+          "lastMessage": { ".validate": "newData.isString() && newData.val().length <= 2000" },
+          "timestamp": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "unread": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
